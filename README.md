@@ -4,7 +4,7 @@
 
 ## Requirements
 
-- VMware Workstation Pro installed in the default directory.
+- [VMware Workstation Pro](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion#:~:text=VMware%20Workstation%20Pro%20for%20PC) installed in the default directory.
 
 ## Usage
 
