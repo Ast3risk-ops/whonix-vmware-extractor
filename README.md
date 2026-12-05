@@ -2,6 +2,10 @@
 
 [Download the bat file](https://github.com/Ast3risk-ops/whonix-vmware-extractor/raw/refs/heads/main/whonix-vmware-extractor.bat) (right click > Save As)
 
+## Requirements
+
+- VMware Workstation Pro installed in the default directory.
+
 ## Usage
 
 1. Extract the Whonix OVA with an archive manager like NanaZip.
